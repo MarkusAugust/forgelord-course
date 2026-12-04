@@ -10,6 +10,6 @@
 //
 // The version in the path is LO-TEK's. PageTest fails if it differs from LotekWebJar.REGISTER,
 // so update it here when you update LO-TEK in build.gradle.kts.
-import { defineLt } from "/webjars/lo-tek/0.45.0/dist/register.js"
+import { defineLt } from "/webjars/lo-tek/0.50.0/dist/register.js"
 
 defineLt()
