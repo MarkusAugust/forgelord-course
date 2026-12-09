@@ -12,8 +12,8 @@ repositories {
     mavenCentral()
 }
 
-val streamlord = "0.24.0"
-val lotek = "0.50.0"
+val streamlord = "0.25.0"
+val lotek = "0.51.0"
 
 dependencies {
     implementation(platform(SpringBootPlugin.BOM_COORDINATES))

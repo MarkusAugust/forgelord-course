@@ -8,8 +8,8 @@
 // 2. The Content-Security-Policy allows scripts from this origin. An inline script would need
 //    the nonce as well; a file needs nothing.
 //
-// The version in the path is LO-TEK's. PageTest fails if it differs from LotekWebJar.REGISTER,
+// The path is LotekWebJar.REGISTER, with LO-TEK's version in it. PageTest fails if they differ,
 // so update it here when you update LO-TEK in build.gradle.kts.
-import { defineLt } from "/webjars/lo-tek/0.50.0/dist/register.js"
+import { defineLt } from "/webjars/lo-tek/0.51.0/dist/lotek.js"
 
 defineLt()
