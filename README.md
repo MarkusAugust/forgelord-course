@@ -677,7 +677,7 @@ became of the stream, and `INNER` is back.
 <details><summary>Solution</summary>
 
 The cards show, and then nothing follows. A click still gets its 204, but the count stays where it
-was until you reload. In the Network tab, `board` finished right after its first event.
+was until you reload. In the Network tab, `board` was cancelled right after its first event.
 
 `INNER` puts the cards inside the element with the id `together-board`. `REPLACE` puts them in its
 place, so the element is gone from the page. That element opened the stream, and `CLEANUP` closes
@@ -822,6 +822,9 @@ quests. A stream that threw would end, and the page would stop following.
 Keep the board open in one window and `/ledger` in another. Wipe the Ledger, close it, open it.
 There is no test: you are done when you have seen the board loading, with quests, empty, and closed.
 Nail up a quest while the Ledger is closed, and see what you get.
+
+The board shows loading only until the stream's first event. The Ledger runs in the same app, so
+that is a blink. To see it for longer, choose 3G in the Network tab's throttling menu, and reload.
 
 **Where:** in the browser. No file changes.
 
