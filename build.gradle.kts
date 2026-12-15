@@ -12,8 +12,8 @@ repositories {
     mavenCentral()
 }
 
-val streamlord = "0.25.0"
-val lotek = "0.51.0"
+val streamlord = "0.26.0"
+val lotek = "1.0.0-rc.1"
 
 dependencies {
     implementation(platform(SpringBootPlugin.BOM_COORDINATES))
@@ -41,8 +41,8 @@ dependencies {
     implementation("io.github.markusaugust.streamlord:streamlord-json-jackson:$streamlord")
 
     // LO-TEK's builder functions, and its CSS and web components as a WebJar.
-    implementation("io.github.markusaugust:lo-tek-interfaces:$lotek")
-    implementation("io.github.markusaugust:lo-tek-kotlinx-html:$lotek")
+    implementation("no.sobernetics:lo-tek-interfaces:$lotek")
+    implementation("no.sobernetics:lo-tek-kotlinx-html:$lotek")
 
     testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
     testImplementation(kotlin("test"))

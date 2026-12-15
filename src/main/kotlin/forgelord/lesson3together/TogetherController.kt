@@ -32,7 +32,7 @@ import kotlinx.html.p
 import no.lotek.ButtonVariant
 import no.lotek.HeadingSize
 import no.lotek.Lt
-import no.lotek.Size
+import no.lotek.ParagraphSize
 import no.lotek.html.lt
 import org.springframework.http.HttpStatus
 import org.springframework.http.MediaType
@@ -148,7 +148,7 @@ val QUESTS =
 private fun FlowContent.cards(riders: Map<String, Int>) {
     cardList(QUESTS, cardId = { "together-${it.id}" }) { quest ->
         h3 { lt(Lt.card.title); +quest.name }
-        p { lt(Lt.paragraph(size = Size.SMALL)); +"Asked by ${quest.askedBy}" }
+        p { lt(Lt.paragraph(size = ParagraphSize.SMALL)); +"Asked by ${quest.askedBy}" }
         p(TogetherPageClasses.RIDERS) { lt(Lt.paragraph()); +ridersText(riders.getValue(quest.id)) }
         button {
             lt(Lt.button(variant = ButtonVariant.SECONDARY))

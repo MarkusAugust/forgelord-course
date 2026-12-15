@@ -6,7 +6,7 @@ import kotlinx.html.p
 import kotlinx.html.span
 import no.lotek.AlertColor
 import no.lotek.Lt
-import no.lotek.Size
+import no.lotek.SpinnerSize
 import no.lotek.html.lt
 
 /** What a status message is telling the reader. */
@@ -34,7 +34,7 @@ fun FlowContent.statusMessage(
         lt(Lt.alert(color = if (status == Status.ERROR) AlertColor.DANGER else AlertColor.INFO))
         attributes["role"] = if (status == Status.ERROR) "alert" else "status"
         if (status == Status.LOADING) {
-            span { lt(Lt.spinner(size = Size.SMALL)) }
+            span { lt(Lt.spinner(size = SpinnerSize.SMALL)) }
         }
         p { +text }
     }

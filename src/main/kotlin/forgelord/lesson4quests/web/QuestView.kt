@@ -30,8 +30,8 @@ import no.lotek.BadgeColor
 import no.lotek.ButtonVariant
 import no.lotek.HeadingSize
 import no.lotek.Lt
+import no.lotek.ParagraphSize
 import no.lotek.ParagraphVariant
-import no.lotek.Size
 import no.lotek.html.lt
 
 const val BOARD_ID = "board"
@@ -91,11 +91,11 @@ fun FlowContent.boardView(result: QuestResult) {
 
 private fun FlowContent.questCard(quest: Quest) {
     h3 { lt(Lt.card.title); +quest.name }
-    p { lt(Lt.paragraph(size = Size.SMALL)); +"Asked by ${quest.giver}" }
+    p { lt(Lt.paragraph(size = ParagraphSize.SMALL)); +"Asked by ${quest.giver}" }
     p { lt(Lt.paragraph()); +quest.text }
     div(QuestPageClasses.CARD_FOOTER) {
         span { lt(Lt.badge(color = BadgeColor.SUCCESS)); +"${quest.reward} marks" }
-        p { lt(Lt.paragraph(size = Size.SMALL)); +riders(quest.riders) }
+        p { lt(Lt.paragraph(size = ParagraphSize.SMALL)); +riders(quest.riders) }
         button {
             lt(Lt.button(variant = ButtonVariant.SECONDARY))
             type = ButtonType.button

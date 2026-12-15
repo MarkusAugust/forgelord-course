@@ -22,7 +22,7 @@ import kotlinx.html.p
 import no.lotek.ButtonVariant
 import no.lotek.HeadingSize
 import no.lotek.Lt
-import no.lotek.Size
+import no.lotek.ParagraphSize
 import no.lotek.html.lt
 import org.springframework.http.HttpStatus
 import org.springframework.http.MediaType
@@ -106,7 +106,7 @@ private fun FlowContent.noticeCard(
         id = "notice-${notice.id}"
         lt(Lt.card())
         h2 { lt(Lt.card.title); +notice.name }
-        p { lt(Lt.paragraph(size = Size.SMALL)); +"Asked by ${notice.askedBy}" }
+        p { lt(Lt.paragraph(size = ParagraphSize.SMALL)); +"Asked by ${notice.askedBy}" }
         p(NoticePageClasses.RIDERS) { lt(Lt.paragraph()); +ridersText(riders) }
         button {
             lt(Lt.button(variant = ButtonVariant.SECONDARY))
