@@ -1,6 +1,9 @@
 @layer forgelord-components {
-  /* LO-TEK's plain list leaves a small gap between its items, and cards need a wider one. */
+  /* LO-TEK's plain list leaves a small gap between its items, and cards need a wider one.
+     A word longer than the card, such as a link, would run out of it. "anywhere" breaks it, and
+     also lets the card shrink in a grid or flex layout, which "break-word" does not. */
   .forgelord-card-list {
     --lt-list-gap: var(--lt-spacing-4);
+    overflow-wrap: anywhere;
   }
 }

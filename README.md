@@ -577,6 +577,9 @@ HTML. Which request brings the new count?
 it and, in Chrome, open its EventStream tab: an event arrives for each ride, from any window. The
 click itself is one POST with an empty answer.
 
+Chrome may mark that POST as cancelled. That is Datastar: on any answer but 200 it stops reading,
+and the browser calls that cancelled. The 204 arrived, and the ride went through.
+
 </details>
 
 ### Kotlin in this lesson
